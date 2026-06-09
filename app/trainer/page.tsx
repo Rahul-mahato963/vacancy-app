@@ -3,6 +3,7 @@
 import { useEffect } from "react";
 
 import Image from "next/image";
+import Navbar from "../componets/navbar";
 
 const skills = [
   "HTML",
@@ -56,6 +57,7 @@ const testimonials = [
 export default function TrainerPage() {
   return (
     <main className="bg-white">
+       <Navbar/>
       {/* Hero Section */}
       <section className="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-20">
         <div className="max-w-7xl mx-auto px-6">

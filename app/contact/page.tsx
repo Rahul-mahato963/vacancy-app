@@ -1,10 +1,12 @@
 "use client";
 import { useEffect } from "react";
 import Link from "next/link";
+import Navbar from "../componets/navbar";
 
 export default function ContactPage() {
   return (
     <main className="bg-white">
+       <Navbar/>
       {/* Hero Section */}
       <section className="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-24">
         <div className="max-w-7xl mx-auto px-6 text-center">

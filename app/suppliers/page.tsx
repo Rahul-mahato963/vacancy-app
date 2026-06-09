@@ -4,6 +4,7 @@ import { useEffect } from "react";
 
 import Image from "next/image";
 import Link from "next/link";
+import Navbar from "../componets/navbar";
 
 const suppliers = [
   {
@@ -62,6 +63,7 @@ const benefits = [
 export default function SuppliersPage() {
   return (
     <main className="bg-white">
+       <Navbar/>
       {/* Hero Section */}
       <section className="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-24">
         <div className="max-w-7xl mx-auto px-6 text-center">

@@ -3,6 +3,7 @@
 import { useEffect } from "react";
 
 import Link from "next/link";
+import Navbar from "../componets/navbar";
 
 const jobSeekerServices = [
   {
@@ -62,6 +63,7 @@ const features = [
 export default function ServicesPage() {
   return (
     <main className="bg-white">
+       <Navbar/>
       {/* Hero Section */}
       <section className="bg-blue-600 text-white py-24">
         <div className="max-w-7xl mx-auto px-6 text-center">
